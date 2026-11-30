@@ -1,13 +1,13 @@
 {
  "v": 1,
  "ed": "stemos",
- "version": "1.2.5",
+ "version": "1.2.6",
  "minExe": "1.0.0",
- "built": "2026-11-30T22:16:04.356Z",
+ "built": "2026-11-30T22:20:33.675Z",
  "parts": [
   {
-   "f": "6951586d147d4df70ac11678d9748d9c8c975649f6f5d11f354d60ef7e1c9d4d.bin",
-   "n": 1567021
+   "f": "3d2283131f4415a2f12049a7eee0df0d8b3a9ae4fb15cb436e0fd378a26757e8.bin",
+   "n": 1568089
   },
   {
    "f": "cee2ff47f3678f7f974030a1bdae7f04f1a1259309b53f06be41f534151ca60f.bin",
