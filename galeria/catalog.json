@@ -29,7 +29,7 @@
      }
     }
    ],
-   "downloads": 7,
+   "downloads": 8,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:03:56.268Z",
@@ -74,8 +74,8 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
-   "score": 10.5,
-   "trend": 2.6
+   "score": 12,
+   "trend": 2.87
   },
   {
    "versions": [
@@ -105,7 +105,7 @@
      }
     }
    ],
-   "downloads": 10,
+   "downloads": 11,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-24T01:28:39.452Z",
@@ -145,8 +145,8 @@
    "editable": false,
    "destacada": false,
    "remixes": 0,
-   "score": 10,
-   "trend": 3.15
+   "score": 11,
+   "trend": 3.28
   },
   {
    "versions": [
@@ -176,7 +176,7 @@
      }
     }
    ],
-   "downloads": 6,
+   "downloads": 7,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:04:39.779Z",
@@ -221,8 +221,8 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
-   "score": 9,
-   "trend": 2.23
+   "score": 10.5,
+   "trend": 2.51
   },
   {
    "versions": [
@@ -252,7 +252,7 @@
      }
     }
    ],
-   "downloads": 6,
+   "downloads": 7,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:03:08.589Z",
@@ -297,8 +297,8 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
-   "score": 9,
-   "trend": 2.23
+   "score": 10.5,
+   "trend": 2.51
   },
   {
    "versions": [
@@ -328,7 +328,7 @@
      }
     }
    ],
-   "downloads": 6,
+   "downloads": 7,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:01:43.680Z",
@@ -373,8 +373,8 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
-   "score": 9,
-   "trend": 2.23
+   "score": 10.5,
+   "trend": 2.51
   },
   {
    "versions": [
@@ -404,7 +404,7 @@
      }
     }
    ],
-   "downloads": 6,
+   "downloads": 7,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:01:05.895Z",
@@ -447,8 +447,8 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
-   "score": 9,
-   "trend": 2.23
+   "score": 10.5,
+   "trend": 2.51
   },
   {
    "versions": [
@@ -478,7 +478,7 @@
      }
     }
    ],
-   "downloads": 6,
+   "downloads": 7,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T19:00:26.711Z",
@@ -521,8 +521,234 @@
    "editable": true,
    "destacada": false,
    "remixes": 0,
+   "score": 10.5,
+   "trend": 2.51
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g7-v1",
+     "date": "2026-11-17T19:02:26.288Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Divisoes.mqx",
+       "size": 7547991,
+       "asset": 760266334,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g7-v1/Divisoes.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 8208,
+       "asset": 760266428,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g7-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 6,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T19:02:24.972Z",
+   "id": 7,
+   "title": "Divisões",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo",
+    "Matemática"
+   ],
+   "etiquetas": [
+    "cálculo",
+    "divisões",
+    "matemática",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Divisões com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/7",
+   "updated": "2026-11-17T19:02:24.972Z",
+   "previews": [
+    "galeria/f/7/v1/prev1.jpg",
+    "galeria/f/7/v1/prev2.jpg"
+   ],
+   "ecras": 94,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/7/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
    "score": 9,
-   "trend": 2.23
+   "trend": 2.15
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g3-v1",
+     "date": "2026-11-17T18:59:32.024Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Buscaminas.mqx",
+       "size": 8021849,
+       "asset": 760257121,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/Buscaminas.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 8565,
+       "asset": 760257183,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 6,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T18:59:30.686Z",
+   "id": 3,
+   "title": "Buscaminas",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo"
+   ],
+   "etiquetas": [
+    "funções executivas",
+    "raciocínio",
+    "lógica",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Buscaminas com tabuleiros cada vez maiores: usar os números para deduzir onde estão as minas. Treina raciocínio lógico, planeamento e flexibilidade cognitiva. Modelo editável.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/3",
+   "updated": "2026-11-17T18:59:30.686Z",
+   "previews": [
+    "galeria/f/3/v1/prev1.jpg",
+    "galeria/f/3/v1/prev2.jpg"
+   ],
+   "ecras": 38,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/3/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 9,
+   "trend": 2.15
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g2-v1",
+     "date": "2026-11-17T18:57:00.636Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Batalha-Naval.mqx",
+       "size": 6256830,
+       "asset": 760249831,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g2-v1/Batalha-Naval.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 9224,
+       "asset": 760249876,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g2-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 6,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T18:56:59.292Z",
+   "id": 2,
+   "title": "Batalha Naval",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo"
+   ],
+   "etiquetas": [
+    "funções executivas",
+    "planeamento",
+    "memória de trabalho",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Jogo de batalha naval com níveis progressivos: descobrir onde estão os barcos, planeando cada tiro e lembrando as posições já tentadas. Treina funções executivas (planeamento, memória de trabalho, raciocínio). Modelo editável: pode mudar níveis, imagens e textos.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/2",
+   "updated": "2026-11-17T18:56:59.292Z",
+   "previews": [
+    "galeria/f/2/v1/prev1.jpg",
+    "galeria/f/2/v1/prev2.jpg"
+   ],
+   "ecras": 41,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/2/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 9,
+   "trend": 2.15
   },
   {
    "versions": [
@@ -590,7 +816,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 8,
-   "trend": 1.98
+   "trend": 1.91
   },
   {
    "versions": [
@@ -659,234 +885,8 @@
    "destacada": false,
    "remixes": 0,
    "score": 8,
-   "trend": 1.98
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g7-v1",
-     "date": "2026-11-17T19:02:26.288Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Divisoes.mqx",
-       "size": 7547991,
-       "asset": 760266334,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g7-v1/Divisoes.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 8208,
-       "asset": 760266428,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g7-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Divisoes-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 5,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T19:02:24.972Z",
-   "id": 7,
-   "title": "Divisões",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo",
-    "Matemática"
-   ],
-   "etiquetas": [
-    "cálculo",
-    "divisões",
-    "matemática",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Divisões com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/7",
-   "updated": "2026-11-17T19:02:24.972Z",
-   "previews": [
-    "galeria/f/7/v1/prev1.jpg",
-    "galeria/f/7/v1/prev2.jpg"
-   ],
-   "ecras": 94,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/7/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 7.5,
-   "trend": 1.86
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g3-v1",
-     "date": "2026-11-17T18:59:32.024Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Buscaminas.mqx",
-       "size": 8021849,
-       "asset": 760257121,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/Buscaminas.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 8565,
-       "asset": 760257183,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 5,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T18:59:30.686Z",
-   "id": 3,
-   "title": "Buscaminas",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo"
-   ],
-   "etiquetas": [
-    "funções executivas",
-    "raciocínio",
-    "lógica",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Buscaminas com tabuleiros cada vez maiores: usar os números para deduzir onde estão as minas. Treina raciocínio lógico, planeamento e flexibilidade cognitiva. Modelo editável.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/3",
-   "updated": "2026-11-17T18:59:30.686Z",
-   "previews": [
-    "galeria/f/3/v1/prev1.jpg",
-    "galeria/f/3/v1/prev2.jpg"
-   ],
-   "ecras": 38,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/3/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 7.5,
-   "trend": 1.86
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g2-v1",
-     "date": "2026-11-17T18:57:00.636Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Batalha-Naval.mqx",
-       "size": 6256830,
-       "asset": 760249831,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g2-v1/Batalha-Naval.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 9224,
-       "asset": 760249876,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g2-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Batalha-Naval-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 5,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T18:56:59.292Z",
-   "id": 2,
-   "title": "Batalha Naval",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo"
-   ],
-   "etiquetas": [
-    "funções executivas",
-    "planeamento",
-    "memória de trabalho",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Jogo de batalha naval com níveis progressivos: descobrir onde estão os barcos, planeando cada tiro e lembrando as posições já tentadas. Treina funções executivas (planeamento, memória de trabalho, raciocínio). Modelo editável: pode mudar níveis, imagens e textos.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/2",
-   "updated": "2026-11-17T18:56:59.292Z",
-   "previews": [
-    "galeria/f/2/v1/prev1.jpg",
-    "galeria/f/2/v1/prev2.jpg"
-   ],
-   "ecras": 41,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/2/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 7.5,
-   "trend": 1.86
+   "trend": 1.91
   }
  ],
- "updated": "2026-12-02T02:46:15.842Z"
+ "updated": "2026-12-03T07:34:52.050Z"
 }
