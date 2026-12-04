@@ -75,7 +75,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.87
+   "trend": 2.79
   },
   {
    "versions": [
@@ -146,7 +146,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 11,
-   "trend": 3.28
+   "trend": 3.14
   },
   {
    "versions": [
@@ -222,7 +222,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 2.51
+   "trend": 2.44
   },
   {
    "versions": [
@@ -298,7 +298,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 2.51
+   "trend": 2.44
   },
   {
    "versions": [
@@ -374,7 +374,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 2.51
+   "trend": 2.44
   },
   {
    "versions": [
@@ -448,7 +448,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 2.51
+   "trend": 2.44
   },
   {
    "versions": [
@@ -522,7 +522,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 2.51
+   "trend": 2.44
   },
   {
    "versions": [
@@ -598,7 +598,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 2.15
+   "trend": 2.09
   },
   {
    "versions": [
@@ -673,7 +673,76 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 2.15
+   "trend": 2.09
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g12-v1",
+     "date": "2026-11-17T18:58:54.821Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
+     ],
+     "files": {
+      "build": {
+       "name": "Monstros-da-Atencao-build.zip",
+       "size": 84181575,
+       "asset": 760255363,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/Monstros-da-Atencao-build.zip",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 14990,
+       "asset": 760255617,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 9,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T18:58:53.870Z",
+   "id": 12,
+   "title": "Monstros da Atenção",
+   "tipo": "app",
+   "areas": [
+    "Infantil",
+    "Cognitivo"
+   ],
+   "etiquetas": [
+    "atenção",
+    "crianças",
+    "mq kids"
+   ],
+   "descricao": "MQ Kids: jogos de atenção para crianças com os monstros — procurar, contar e reagir, com música e vídeo. Só para jogar.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "3–6 anos",
+    "7–12 anos"
+   ],
+   "licenca": "Todos os direitos reservados",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/12",
+   "updated": "2026-11-17T18:58:53.870Z",
+   "previews": [],
+   "thumb": "galeria/f/12/v1/capa.jpg",
+   "editable": false,
+   "destacada": false,
+   "remixes": 0,
+   "score": 9,
+   "trend": 2.09
   },
   {
    "versions": [
@@ -748,7 +817,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 2.15
+   "trend": 2.09
   },
   {
    "versions": [
@@ -816,77 +885,8 @@
    "destacada": false,
    "remixes": 0,
    "score": 8,
-   "trend": 1.91
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g12-v1",
-     "date": "2026-11-17T18:58:54.821Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
-     ],
-     "files": {
-      "build": {
-       "name": "Monstros-da-Atencao-build.zip",
-       "size": 84181575,
-       "asset": 760255363,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/Monstros-da-Atencao-build.zip",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 14990,
-       "asset": 760255617,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 8,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T18:58:53.870Z",
-   "id": 12,
-   "title": "Monstros da Atenção",
-   "tipo": "app",
-   "areas": [
-    "Infantil",
-    "Cognitivo"
-   ],
-   "etiquetas": [
-    "atenção",
-    "crianças",
-    "mq kids"
-   ],
-   "descricao": "MQ Kids: jogos de atenção para crianças com os monstros — procurar, contar e reagir, com música e vídeo. Só para jogar.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "3–6 anos",
-    "7–12 anos"
-   ],
-   "licenca": "Todos os direitos reservados",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/12",
-   "updated": "2026-11-17T18:58:53.870Z",
-   "previews": [],
-   "thumb": "galeria/f/12/v1/capa.jpg",
-   "editable": false,
-   "destacada": false,
-   "remixes": 0,
-   "score": 8,
-   "trend": 1.91
+   "trend": 1.86
   }
  ],
- "updated": "2026-12-03T07:34:52.050Z"
+ "updated": "2026-12-04T07:59:13.124Z"
 }
