@@ -21,7 +21,7 @@ html body #castWait footer{position:absolute;bottom:4vh;font-size:2vh;letter-spa
    Canais: «stable» para todos; «test» só nas instalações com um código de testes assinado. */
 (function () {
   'use strict';
-  var ED = "player", KEY = "bmu/BbnihXMdBNBURuK74E8gO9q/cXy7MBtE8nW6NMU=", PUB0 = ["nY28n88patXroGvip+uhe1vtw+eI93BN1SCM04agZWc=", "ZNE1tLEdenDqnEmOzMA9b99jOy+OP+msS9nJqQx3aAM="], BUILD = "4.8z149";
+  var ED = "player", KEY = "bmu/BbnihXMdBNBURuK74E8gO9q/cXy7MBtE8nW6NMU=", PUB0 = ["nY28n88patXroGvip+uhe1vtw+eI93BN1SCM04agZWc=", "ZNE1tLEdenDqnEmOzMA9b99jOy+OP+msS9nJqQx3aAM="], BUILD = "4.8z150";
   var BASES = ['https://mqtechnologies.github.io/mq-plugins/updates/', 'https://raw.githubusercontent.com/mqtechnologies/mq-plugins/main/updates/'];
   var nacl = window.nacl;
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } return null; }
@@ -2848,10 +2848,10 @@ function updRace(){const T=G.querySelector('.pill.race');if(!T||!S.race)return;T
 function floatTxt(txt,color,x,y){const f=document.createElement('div');f.className='float';f.textContent=txt;f.style.color=color;f.style.left=x+'px';f.style.top=y+'px';G.append(f);setTimeout(()=>f.remove(),1000)}
 /* penalizações dos modos: vidas e contra-relógio */
 function hurt(n){if(!S.running||!n)return;
-  if(S.life){const before=S.life.left;S.life.left=Math.max(0,S.life.left-n);updLife();const L=G.querySelector('.pill.life');if(L){L.classList.remove('hit');void L.offsetWidth;L.classList.add('hit');
+  if(S.life&&G.querySelector('.hud .pill.life')){const before=S.life.left;S.life.left=Math.max(0,S.life.left-n);updLife();const L=G.querySelector('.pill.life');if(L){L.classList.remove('hit');void L.offsetWidth;L.classList.add('hit');
       L.querySelectorAll('.lifebar i').forEach((i,k)=>{if(k>=S.life.left&&k<before){i.classList.remove('lost');void i.offsetWidth;i.classList.add('lost')}})}
     floatTxt('−'+n+' ♥','#e0322b',1450,95);if(S.life.left<=0)gameOver('life')}
-  if(S.race){S.race.left-=3000*n;updRace();floatTxt('−'+3*n+' s','#e0322b',1450,95);if(S.race.left<=0)gameOver('time')}}
+  if(S.race&&G.querySelector('.hud .pill.race')){S.race.left-=3000*n;updRace();floatTxt('−'+3*n+' s','#e0322b',1450,95);if(S.race.left<=0)gameOver('time')}}
 /* relógio do contra-relógio: só corre nos ecrãs com tarefa, nunca nas instruções nem em pausa */
 let lastTick=performance.now();
 setInterval(()=>{const now=performance.now(),dt=now-lastTick;lastTick=now;const M=S.M;
@@ -2867,8 +2867,9 @@ stage.addEventListener('pointerdown',e=>{const p=toStage(e);S.lastPt={x:Math.rou
 {let lastT=0;stage.addEventListener('pointermove',e=>{if(!S.running||S.paused||!S.sess)return /* a trajetória do rato grava-se sempre */;const now=performance.now();if(now-lastT<100)return;lastT=now;const tr=S.sess.traj=S.sess.traj||[];if(tr.length>=20000)return;const p=toStage(e);tr.push([S.idx,Math.round(now-S.shownAt),Math.round(p.x),Math.round(p.y)])},true);
  /* os toques/cliques ficam na mesma lista, com 1 no fim */
  stage.addEventListener('pointerdown',e=>{if(!S.running||S.paused||!S.sess)return;const tr=S.sess.traj=S.sess.traj||[];if(tr.length>=20000)return;const p=toStage(e);tr.push([S.idx,Math.round(performance.now()-S.shownAt),Math.round(p.x),Math.round(p.y),1])},true)}
-function bumpScore(ok){if(S.M&&S.M.noUi)return;if(ok)S.score.up++;else S.score.dn++;if(S.sess){S.sess.score={...S.score}}
-  const n=G.querySelector(ok?'.pill .n.up':'.pill .n.dn');if(n){n.textContent=ok?S.score.up:S.score.dn;n.classList.remove('bump');void n.offsetWidth;n.classList.add('bump')}
+/* os pontos (👍👎) só se contam com o contador no ecrã; as vidas e o tempo, idem (ver hurt) */
+function bumpScore(ok){if(S.M&&S.M.noUi)return;
+  const n=G.querySelector(ok?'.pill.score .n.up':'.pill.score .n.dn');if(n){if(ok)S.score.up++;else S.score.dn++;if(S.sess){S.sess.score={...S.score}}n.textContent=ok?S.score.up:S.score.dn;n.classList.remove('bump');void n.offsetWidth;n.classList.add('bump')}
   if(!ok)hurt(1)}
 /* acerto: o objeto desaparece com animação e som positivo (ou o som próprio do objeto) */
 function sndSoft(ok){if(!O.sound)return;if(ok){tone(880,880,0,.16,'sine',.14);tone(1320,1320,.06,.14,'sine',.06)}else{tone(240,200,0,.2,'sine',.16)}}
@@ -10087,7 +10088,7 @@ if(!EMB&&GT.has())GT.state().then(s=>{DK.gst=s}).catch(()=>{});
 .dk .ver{background:rgba(255,255,255,.85)!important;padding:4px 12px!important;border-radius:12px!important}.dk #dev .ver{background:rgba(20,34,46,.8)!important}
 `;document.head.append(st)}
 /* ---------- rodapé limpo: só a versão (discreta); contactos e © em Ajuda › Sobre o MQ Creator ---------- */
-const MQ_BUILD='4.8z149'; /* atualizado em cada publicação */
+const MQ_BUILD='4.8z150'; /* atualizado em cada publicação */
 (()=>{const T={'Sobre o MQ Creator':['Quant a MQ Creator','Acerca de MQ Creator','About MQ Creator','À propos de MQ Creator','Über MQ Creator','Informazioni su MQ Creator'],
   'Versão':['Versió','Versión','Version','Version','Version','Versione'],'Contacto':['Contacte','Contacto','Contact','Contact','Kontakt','Contatto'],
   'Licenças de terceiros':['Llicències de tercers','Licencias de terceros','Third-party licences','Licences tierces','Lizenzen Dritter','Licenze di terze parti'],
