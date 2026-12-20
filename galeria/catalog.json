@@ -70,7 +70,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.25
+   "trend": 2.23
   },
   {
    "versions": [
@@ -146,7 +146,227 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.04
+   "trend": 2.03
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g8-v1",
+     "date": "2026-11-17T19:03:09.902Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Multiplicacoes.mqx",
+       "size": 7272287,
+       "asset": 760268843,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g8-v1/Multiplicacoes.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 8657,
+       "asset": 760268907,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g8-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 8,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T19:03:08.589Z",
+   "id": 8,
+   "title": "Multiplicações",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo",
+    "Matemática"
+   ],
+   "etiquetas": [
+    "cálculo",
+    "multiplicações",
+    "matemática",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Multiplicações com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/8",
+   "updated": "2026-11-17T19:03:08.589Z",
+   "previews": [
+    "galeria/f/8/v1/prev1.jpg",
+    "galeria/f/8/v1/prev2.jpg"
+   ],
+   "ecras": 91,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/8/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 12,
+   "trend": 2.03
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g3-v1",
+     "date": "2026-11-17T18:59:32.024Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Buscaminas.mqx",
+       "size": 8021849,
+       "asset": 760257121,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/Buscaminas.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 8565,
+       "asset": 760257183,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 8,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T18:59:30.686Z",
+   "id": 3,
+   "title": "Buscaminas",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo"
+   ],
+   "etiquetas": [
+    "funções executivas",
+    "raciocínio",
+    "lógica",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Buscaminas com tabuleiros cada vez maiores: usar os números para deduzir onde estão as minas. Treina raciocínio lógico, planeamento e flexibilidade cognitiva. Modelo editável.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/3",
+   "updated": "2026-11-17T18:59:30.686Z",
+   "previews": [
+    "galeria/f/3/v1/prev1.jpg",
+    "galeria/f/3/v1/prev2.jpg"
+   ],
+   "ecras": 38,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/3/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 12,
+   "trend": 2.03
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g12-v1",
+     "date": "2026-11-17T18:58:54.821Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
+     ],
+     "files": {
+      "build": {
+       "name": "Monstros-da-Atencao-build.zip",
+       "size": 84181575,
+       "asset": 760255363,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/Monstros-da-Atencao-build.zip",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 14990,
+       "asset": 760255617,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 11,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T18:58:53.870Z",
+   "id": 12,
+   "title": "Monstros da Atenção",
+   "tipo": "app",
+   "areas": [
+    "Infantil",
+    "Cognitivo"
+   ],
+   "etiquetas": [
+    "atenção",
+    "crianças",
+    "mq kids"
+   ],
+   "descricao": "MQ Kids: jogos de atenção para crianças com os monstros — procurar, contar e reagir, com música e vídeo. Só para jogar.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "3–6 anos",
+    "7–12 anos"
+   ],
+   "licenca": "Todos os direitos reservados",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/12",
+   "updated": "2026-11-17T18:58:53.870Z",
+   "previews": [],
+   "thumb": "galeria/f/12/v1/capa.jpg",
+   "editable": false,
+   "destacada": false,
+   "remixes": 0,
+   "score": 11,
+   "trend": 1.86
   },
   {
    "versions": [
@@ -222,83 +442,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.78
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g8-v1",
-     "date": "2026-11-17T19:03:09.902Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Multiplicacoes.mqx",
-       "size": 7272287,
-       "asset": 760268843,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g8-v1/Multiplicacoes.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 8657,
-       "asset": 760268907,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g8-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Multiplicacoes-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 7,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T19:03:08.589Z",
-   "id": 8,
-   "title": "Multiplicações",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo",
-    "Matemática"
-   ],
-   "etiquetas": [
-    "cálculo",
-    "multiplicações",
-    "matemática",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Multiplicações com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/8",
-   "updated": "2026-11-17T19:03:08.589Z",
-   "previews": [
-    "galeria/f/8/v1/prev1.jpg",
-    "galeria/f/8/v1/prev2.jpg"
-   ],
-   "ecras": 91,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/8/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 10.5,
-   "trend": 1.78
+   "trend": 1.77
   },
   {
    "versions": [
@@ -374,7 +518,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.78
+   "trend": 1.77
   },
   {
    "versions": [
@@ -448,7 +592,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.78
+   "trend": 1.77
   },
   {
    "versions": [
@@ -522,76 +666,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.78
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g12-v1",
-     "date": "2026-11-17T18:58:54.821Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
-     ],
-     "files": {
-      "build": {
-       "name": "Monstros-da-Atencao-build.zip",
-       "size": 84181575,
-       "asset": 760255363,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/Monstros-da-Atencao-build.zip",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao.zip"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 14990,
-       "asset": 760255617,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g12-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Monstros-da-Atencao-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 10,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T18:58:53.870Z",
-   "id": 12,
-   "title": "Monstros da Atenção",
-   "tipo": "app",
-   "areas": [
-    "Infantil",
-    "Cognitivo"
-   ],
-   "etiquetas": [
-    "atenção",
-    "crianças",
-    "mq kids"
-   ],
-   "descricao": "MQ Kids: jogos de atenção para crianças com os monstros — procurar, contar e reagir, com música e vídeo. Só para jogar.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "3–6 anos",
-    "7–12 anos"
-   ],
-   "licenca": "Todos os direitos reservados",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/12",
-   "updated": "2026-11-17T18:58:53.870Z",
-   "previews": [],
-   "thumb": "galeria/f/12/v1/capa.jpg",
-   "editable": false,
-   "destacada": false,
-   "remixes": 0,
-   "score": 10,
-   "trend": 1.7
+   "trend": 1.77
   },
   {
    "versions": [
@@ -667,82 +742,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.53
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g3-v1",
-     "date": "2026-11-17T18:59:32.024Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Buscaminas.mqx",
-       "size": 8021849,
-       "asset": 760257121,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/Buscaminas.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 8565,
-       "asset": 760257183,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g3-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Buscaminas-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 6,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T18:59:30.686Z",
-   "id": 3,
-   "title": "Buscaminas",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo"
-   ],
-   "etiquetas": [
-    "funções executivas",
-    "raciocínio",
-    "lógica",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Buscaminas com tabuleiros cada vez maiores: usar os números para deduzir onde estão as minas. Treina raciocínio lógico, planeamento e flexibilidade cognitiva. Modelo editável.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/3",
-   "updated": "2026-11-17T18:59:30.686Z",
-   "previews": [
-    "galeria/f/3/v1/prev1.jpg",
-    "galeria/f/3/v1/prev2.jpg"
-   ],
-   "ecras": 38,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/3/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 9,
-   "trend": 1.53
+   "trend": 1.52
   },
   {
    "versions": [
@@ -817,7 +817,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.53
+   "trend": 1.52
   },
   {
    "versions": [
@@ -885,8 +885,8 @@
    "destacada": false,
    "remixes": 0,
    "score": 8,
-   "trend": 1.36
+   "trend": 1.35
   }
  ],
- "updated": "2026-12-20T12:27:09.347Z"
+ "updated": "2026-12-20T21:40:50.762Z"
 }
