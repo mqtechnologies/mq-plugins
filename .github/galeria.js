@@ -91,7 +91,10 @@ function mqxInfo(b) {
     const mq = zipRead(b, (n) => /\.mq$/i.test(n)); if (!mq) return info;
     const t = mq.data.toString('utf8').replace(/^\uFEFF/, ''); const d = JSON.parse(t);
     const acts = EV(d.Activities); info.ecras = acts.filter((a) => !/CoffeBreak/.test(a.$type || '')).length;
-    info.plugins = [...new Set([...t.matchAll(/"MqPlugin"\s*:\s*"([^"]+)"/g)].map((m) => m[1]))].slice(0, 6);
+    /* plugins usados pelos ecrãs: "MqPlugin" é um objeto {id, name, …} (nos .mqx antigos podia ser só o texto) */
+    const pl = []; const walk = (o) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o)) { o.forEach(walk); return; }
+      for (const k in o) { const v = o[k]; if (k === 'MqPlugin' && v) { const nm = typeof v === 'string' ? v : (v.name || v.id); if (nm) pl.push(String(nm)); } else if (v && typeof v === 'object') walk(v); } };
+    walk(d); info.plugins = [...new Set(pl)].slice(0, 6);
     info.camara = /Gesture|Kinect|BodyTrack|Pose|Camera|Exergame|HeadTrack/i.test(acts.map((a) => a.$type || '').join(' ')) || /"(UseCamera|BodyTracking|HeadControl)"\s*:\s*true/.test(t);
     /* imagens de fundo médias (nem ícones nem gigantes), sem repetidas */
     const imgs = [...new Set(Object.values(d.ImageData || {}).filter((v) => typeof v === 'string' && v.length > 40000 && v.length < (sharp ? 12e6 : 330000)))].sort((x, y) => y.length - x.length).slice(0, 3);
