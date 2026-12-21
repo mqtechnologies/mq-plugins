@@ -60,13 +60,13 @@
   {
    "id": "com.musiquence.board",
    "name": "MQ Board",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "description": "Create your own board games (race games, trivia-style quizzes with categories) without programming: board, rules and questions, a simulator to test design decisions, board styles or your own artwork, and play against the computer",
    "icon": "🎲",
    "author": "Musiquence",
-   "file": "plugins/Board-1.0.4.zip",
-   "size": 246988,
-   "sha256": "cb6e2861184bdd3b85f5e1f32c36d41b24a57cd514828768145d1b6560386661"
+   "file": "plugins/Board-1.0.5.zip",
+   "size": 290312,
+   "sha256": "312bd85d2798546cd72c9eabdb6dec0492edd9ed54945e925ed6c628804c42a8"
   }
  ]
 }
