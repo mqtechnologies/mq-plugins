@@ -5,6 +5,82 @@
    "versions": [
     {
      "v": 1,
+     "tag": "g9-v1",
+     "date": "2026-11-17T19:03:57.685Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas.mqx",
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas-capa.jpg"
+     ],
+     "files": {
+      "mqx": {
+       "name": "Somas.mqx",
+       "size": 9228491,
+       "asset": 760271327,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g9-v1/Somas.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas.mqx"
+      },
+      "img": {
+       "name": "capa.jpg",
+       "size": 8318,
+       "asset": 760271397,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g9-v1/capa.jpg",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas-capa.jpg"
+      }
+     }
+    }
+   ],
+   "downloads": 9,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-11-17T19:03:56.268Z",
+   "id": 9,
+   "title": "Somas",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo",
+    "Matemática"
+   ],
+   "etiquetas": [
+    "cálculo",
+    "somas",
+    "matemática",
+    "estimulação cognitiva"
+   ],
+   "descricao": "Somas com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Adultos",
+    "Idosos"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/9",
+   "updated": "2026-11-17T19:03:56.268Z",
+   "previews": [
+    "galeria/f/9/v1/prev1.jpg",
+    "galeria/f/9/v1/prev2.jpg"
+   ],
+   "ecras": 102,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/9/v1/capa.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 13.5,
+   "trend": 2.25
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
      "tag": "g13-v1",
      "date": "2026-11-24T01:28:41.020Z",
      "src": [
@@ -70,83 +146,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.22
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
-     "tag": "g9-v1",
-     "date": "2026-11-17T19:03:57.685Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas.mqx",
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas-capa.jpg"
-     ],
-     "files": {
-      "mqx": {
-       "name": "Somas.mqx",
-       "size": 9228491,
-       "asset": 760271327,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g9-v1/Somas.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas.mqx"
-      },
-      "img": {
-       "name": "capa.jpg",
-       "size": 8318,
-       "asset": 760271397,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g9-v1/capa.jpg",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Somas-capa.jpg"
-      }
-     }
-    }
-   ],
-   "downloads": 8,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-11-17T19:03:56.268Z",
-   "id": 9,
-   "title": "Somas",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo",
-    "Matemática"
-   ],
-   "etiquetas": [
-    "cálculo",
-    "somas",
-    "matemática",
-    "estimulação cognitiva"
-   ],
-   "descricao": "Somas com níveis progressivos, do mais simples ao mais exigente (cálculo mental). Treina cálculo, atenção e memória de trabalho. Modelo editável.",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Adultos",
-    "Idosos"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/9",
-   "updated": "2026-11-17T19:03:56.268Z",
-   "previews": [
-    "galeria/f/9/v1/prev1.jpg",
-    "galeria/f/9/v1/prev2.jpg"
-   ],
-   "ecras": 102,
-   "plugins": [],
-   "camara": false,
-   "thumb": "galeria/f/9/v1/capa.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 12,
-   "trend": 2.02
+   "trend": 2.21
   },
   {
    "versions": [
@@ -222,7 +222,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.02
+   "trend": 2
   },
   {
    "versions": [
@@ -297,7 +297,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.02
+   "trend": 2
   },
   {
    "versions": [
@@ -327,7 +327,7 @@
      }
     }
    ],
-   "downloads": 11,
+   "downloads": 12,
    "likes": 0,
    "comments": 0,
    "created": "2026-11-17T18:58:53.870Z",
@@ -365,8 +365,8 @@
    "editable": false,
    "destacada": false,
    "remixes": 0,
-   "score": 11,
-   "trend": 1.85
+   "score": 12,
+   "trend": 2
   },
   {
    "versions": [
@@ -442,7 +442,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.76
+   "trend": 1.75
   },
   {
    "versions": [
@@ -518,7 +518,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.76
+   "trend": 1.75
   },
   {
    "versions": [
@@ -592,7 +592,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.76
+   "trend": 1.75
   },
   {
    "versions": [
@@ -666,7 +666,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 10.5,
-   "trend": 1.76
+   "trend": 1.75
   },
   {
    "versions": [
@@ -742,7 +742,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.51
+   "trend": 1.5
   },
   {
    "versions": [
@@ -817,7 +817,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.51
+   "trend": 1.5
   },
   {
    "versions": [
@@ -975,8 +975,8 @@
    "destacada": false,
    "remixes": 0,
    "score": 6,
-   "trend": 4.03
+   "trend": 3.71
   }
  ],
- "updated": "2026-12-21T05:47:19.814Z"
+ "updated": "2026-12-21T15:34:33.019Z"
 }
