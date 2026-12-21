@@ -146,7 +146,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.03
+   "trend": 2.02
   },
   {
    "versions": [
@@ -222,7 +222,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.03
+   "trend": 2.02
   },
   {
    "versions": [
@@ -297,7 +297,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.03
+   "trend": 2.02
   },
   {
    "versions": [
@@ -366,7 +366,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 11,
-   "trend": 1.86
+   "trend": 1.85
   },
   {
    "versions": [
@@ -886,7 +886,77 @@
    "remixes": 0,
    "score": 8,
    "trend": 1.35
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
+     "tag": "g14-v1",
+     "date": "2026-12-21T00:39:57.172Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
+     ],
+     "files": {
+      "mqx": {
+       "name": "O-jogo-do-ganso.mqx",
+       "size": 4457092,
+       "asset": 913248162,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v1/O-jogo-do-ganso.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
+      }
+     }
+    }
+   ],
+   "downloads": 0,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-12-21T00:39:55.896Z",
+   "id": 14,
+   "title": "O jogo do ganso",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo",
+    "Matemática",
+    "Infantil"
+   ],
+   "etiquetas": [
+    "jogo da glória",
+    "jogo do ganso",
+    "tabuleiro",
+    "dado",
+    "contar",
+    "turnos"
+   ],
+   "descricao": "O clássico jogo da glória (jogo do ganso): lança-se o dado e avança-se pelas 63 casas, com gansos que fazem saltar e voltar a lançar, pontes, pousada, poço, labirinto, prisão e morte. Joga-se por turnos contra outra pessoa ou contra a máquina.\n\nFeito com o plugin MQ Board, por isso pode ser editado: mudar as casas, as regras, o dado, as perguntas e o aspeto, e simular partidas para ver quanto duram.\n\nA imagem do tabuleiro foi criada com o Copilot (Microsoft).",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Todas"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/14",
+   "updated": "2026-12-21T00:39:55.896Z",
+   "previews": [
+    "galeria/f/14/v1/prev1.jpg",
+    "galeria/f/14/v1/prev2.jpg"
+   ],
+   "ecras": 3,
+   "plugins": [],
+   "camara": false,
+   "thumb": "galeria/f/14/v1/prev1.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 0,
+   "trend": 0
   }
  ],
- "updated": "2026-12-20T21:40:50.762Z"
+ "updated": "2026-12-21T00:40:08.540Z"
 }
