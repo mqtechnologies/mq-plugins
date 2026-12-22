@@ -36,6 +36,21 @@ function cleanup(ed) {
   const pd = path.join(U, ed, 'p'); if (!fs.existsSync(pd)) return;
   for (const f of fs.readdirSync(pd)) if (!keep.has(f)) { fs.unlinkSync(path.join(pd, f)); console.log(ed, 'apagada', f); }
 }
+/* catálogo de plugins: plugins.json (o que o MQ Creator 4.8z156+ lê) fica assinado em plugins.sig */
+if (mode === 'catalog') {
+  const R = path.join(__dirname, '..'), pj = path.join(R, 'plugins.json'), ps = path.join(R, 'plugins.sig');
+  if (!fs.existsSync(pj)) { console.log('sem plugins.json'); process.exit(0); }
+  const text = fs.readFileSync(pj, 'utf8'); const j = JSON.parse(text);
+  for (const p of j.plugins) {
+    const f = path.join(R, p.file); if (!fs.existsSync(f)) throw new Error('falta ' + p.file);
+    const b = fs.readFileSync(f); if (require('crypto').createHash('sha256').update(b).digest('hex') !== p.sha256 || b.length !== p.size) throw new Error('pacote diferente do catálogo: ' + p.file);
+  }
+  const pk = sk.subarray(32);
+  if (fs.existsSync(ps) && nacl.sign.detached.verify(Buffer.from(text, 'utf8'), Buffer.from(fs.readFileSync(ps, 'utf8').trim(), 'base64'), pk)) { console.log('catálogo já assinado'); process.exit(0); }
+  fs.writeFileSync(ps, Buffer.from(nacl.sign.detached(Buffer.from(text, 'utf8'), sk)).toString('base64') + '\n');
+  console.log('catálogo assinado:', j.plugins.map(p => p.id + ' ' + p.version).join(', '));
+  process.exit(0);
+}
 const eds = fs.readdirSync(U).filter(d => fs.existsSync(path.join(U, d, 'pending.json')) && (which === 'all' || which === d));
 for (const ed of eds) {
   if (mode === 'test') {

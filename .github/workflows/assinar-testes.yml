@@ -4,7 +4,7 @@ name: Assinar testes
 on:
   push:
     branches: [main]
-    paths: ['updates/*/pending.json']
+    paths: ['updates/*/pending.json', 'plugins.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,10 +17,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Assinar
         env: { MQ_SIGN_KEY: '${{ secrets.MQ_SIGN_KEY }}' }
-        run: node .github/mqsign.js test
+        run: node .github/mqsign.js test && node .github/mqsign.js catalog
       - name: Guardar
         run: |
           git config user.name "mq-updates"; git config user.email "mq-updates@users.noreply.github.com"
-          git add -A updates
+          git add -A updates; if [ -f plugins.sig ]; then git add plugins.sig; fi
           # se entretanto entrou outro commit no main (ex.: o recetor da TV), junta-o antes de enviar
-          git diff --cached --quiet || (git commit -m "Atualização de testes assinada" && for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; sleep 5; done)
+          git diff --cached --quiet || (git commit -m "Atualizações / catálogo de plugins assinados" && for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; sleep 5; done)
