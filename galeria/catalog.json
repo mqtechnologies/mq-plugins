@@ -704,6 +704,24 @@
       }
      },
      "notas": "A ficha move-se à mão: as crianças contam as casas\n\n_No response_"
+    },
+    {
+     "v": 3,
+     "tag": "g14-v3",
+     "date": "2026-12-25T14:25:20.527Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
+     ],
+     "files": {
+      "mqx": {
+       "name": "O-jogo-do-ganso.mqx",
+       "size": 4688861,
+       "asset": 941027212,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v3/O-jogo-do-ganso.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
+      }
+     },
+     "notas": "Tabuleiro ilustrado com as casas encaixadas no desenho, nomes dos jogadores, casa de cada jogador destacada e fichas que se arrastam com o dedo"
     }
    ],
    "downloads": 6,
@@ -741,22 +759,22 @@
     "url": "https://github.com/mqtechnologies"
    },
    "url": "https://github.com/mqtechnologies/mq-plugins/issues/14",
-   "updated": "2026-12-21T00:59:12.561Z",
+   "updated": "2026-12-25T14:25:18.948Z",
    "previews": [
-    "galeria/f/14/v2/prev1.jpg",
-    "galeria/f/14/v2/prev2.jpg"
+    "galeria/f/14/v3/prev1.jpg",
+    "galeria/f/14/v3/prev2.jpg"
    ],
    "ecras": 3,
    "plugins": [
     "MQ Board"
    ],
    "camara": false,
-   "thumb": "galeria/f/14/v2/prev1.jpg",
+   "thumb": "galeria/f/14/v3/prev1.jpg",
    "editable": true,
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 3.52
+   "trend": 3.51
   },
   {
    "versions": [
@@ -978,5 +996,5 @@
    "trend": 1.27
   }
  ],
- "updated": "2026-12-25T13:57:09.307Z"
+ "updated": "2026-12-25T14:25:31.163Z"
 }
