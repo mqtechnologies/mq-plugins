@@ -5,6 +5,114 @@
    "versions": [
     {
      "v": 1,
+     "tag": "g14-v1",
+     "date": "2026-12-21T00:39:57.172Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
+     ],
+     "files": {
+      "mqx": {
+       "name": "O-jogo-do-ganso.mqx",
+       "size": 4457092,
+       "asset": 913248162,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v1/O-jogo-do-ganso.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
+      }
+     }
+    },
+    {
+     "v": 2,
+     "tag": "g14-v2",
+     "date": "2026-12-21T00:59:14.231Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v2.mqx"
+     ],
+     "files": {
+      "mqx": {
+       "name": "O-jogo-do-ganso.mqx",
+       "size": 4466583,
+       "asset": 913308780,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v2/O-jogo-do-ganso.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v2.mqx"
+      }
+     },
+     "notas": "A ficha move-se à mão: as crianças contam as casas\n\n_No response_"
+    },
+    {
+     "v": 3,
+     "tag": "g14-v3",
+     "date": "2026-12-25T14:25:20.527Z",
+     "src": [
+      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
+     ],
+     "files": {
+      "mqx": {
+       "name": "O-jogo-do-ganso.mqx",
+       "size": 4688861,
+       "asset": 941027212,
+       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v3/O-jogo-do-ganso.mqx",
+       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
+      }
+     },
+     "notas": "Tabuleiro ilustrado com as casas encaixadas no desenho, nomes dos jogadores, casa de cada jogador destacada e fichas que se arrastam com o dedo"
+    }
+   ],
+   "downloads": 9,
+   "likes": 0,
+   "comments": 0,
+   "created": "2026-12-21T00:39:55.896Z",
+   "id": 14,
+   "title": "O jogo do ganso",
+   "tipo": "tpl",
+   "areas": [
+    "Cognitivo",
+    "Matemática",
+    "Infantil"
+   ],
+   "etiquetas": [
+    "jogo da glória",
+    "jogo do ganso",
+    "tabuleiro",
+    "dado",
+    "contar",
+    "turnos"
+   ],
+   "descricao": "O clássico jogo da glória (jogo do ganso): lança-se o dado e avança-se pelas 63 casas, com gansos que fazem saltar e voltar a lançar, pontes, pousada, poço, labirinto, prisão e morte. Joga-se por turnos contra outra pessoa ou contra a máquina.\n\nFeito com o plugin MQ Board, por isso pode ser editado: mudar as casas, as regras, o dado, as perguntas e o aspeto, e simular partidas para ver quanto duram.\n\nA imagem do tabuleiro foi criada com o Copilot (Microsoft).",
+   "linguas": [
+    "Português"
+   ],
+   "idade": [
+    "Todas"
+   ],
+   "licenca": "CC BY-NC 4.0",
+   "autor": {
+    "login": "mqtechnologies",
+    "name": "MQ Technologies",
+    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
+    "url": "https://github.com/mqtechnologies"
+   },
+   "url": "https://github.com/mqtechnologies/mq-plugins/issues/14",
+   "updated": "2026-12-25T14:25:18.948Z",
+   "previews": [
+    "galeria/f/14/v3/prev1.jpg",
+    "galeria/f/14/v3/prev2.jpg"
+   ],
+   "ecras": 3,
+   "plugins": [
+    "MQ Board"
+   ],
+   "camara": false,
+   "thumb": "galeria/f/14/v3/prev1.jpg",
+   "editable": true,
+   "destacada": false,
+   "remixes": 0,
+   "score": 13.5,
+   "trend": 5.13
+  },
+  {
+   "versions": [
+    {
+     "v": 1,
      "tag": "g9-v1",
      "date": "2026-11-17T19:03:57.685Z",
      "src": [
@@ -75,7 +183,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 13.5,
-   "trend": 2.14
+   "trend": 2.13
   },
   {
    "versions": [
@@ -146,7 +254,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 2.07
+   "trend": 2.06
   },
   {
    "versions": [
@@ -222,7 +330,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 1.9
+   "trend": 1.89
   },
   {
    "versions": [
@@ -297,7 +405,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 1.9
+   "trend": 1.89
   },
   {
    "versions": [
@@ -366,7 +474,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 12,
-   "trend": 1.9
+   "trend": 1.89
   },
   {
    "versions": [
@@ -672,114 +780,6 @@
    "versions": [
     {
      "v": 1,
-     "tag": "g14-v1",
-     "date": "2026-12-21T00:39:57.172Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
-     ],
-     "files": {
-      "mqx": {
-       "name": "O-jogo-do-ganso.mqx",
-       "size": 4457092,
-       "asset": 913248162,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v1/O-jogo-do-ganso.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso.mqx"
-      }
-     }
-    },
-    {
-     "v": 2,
-     "tag": "g14-v2",
-     "date": "2026-12-21T00:59:14.231Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v2.mqx"
-     ],
-     "files": {
-      "mqx": {
-       "name": "O-jogo-do-ganso.mqx",
-       "size": 4466583,
-       "asset": 913308780,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v2/O-jogo-do-ganso.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v2.mqx"
-      }
-     },
-     "notas": "A ficha move-se à mão: as crianças contam as casas\n\n_No response_"
-    },
-    {
-     "v": 3,
-     "tag": "g14-v3",
-     "date": "2026-12-25T14:25:20.527Z",
-     "src": [
-      "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
-     ],
-     "files": {
-      "mqx": {
-       "name": "O-jogo-do-ganso.mqx",
-       "size": 4688861,
-       "asset": 941027212,
-       "url": "https://github.com/mqtechnologies/mq-plugins/releases/download/g14-v3/O-jogo-do-ganso.mqx",
-       "src": "https://raw.githubusercontent.com/mqtechnologies/mq-plugins/galeria-fontes/Jogo-do-ganso-v3.mqx"
-      }
-     },
-     "notas": "Tabuleiro ilustrado com as casas encaixadas no desenho, nomes dos jogadores, casa de cada jogador destacada e fichas que se arrastam com o dedo"
-    }
-   ],
-   "downloads": 6,
-   "likes": 0,
-   "comments": 0,
-   "created": "2026-12-21T00:39:55.896Z",
-   "id": 14,
-   "title": "O jogo do ganso",
-   "tipo": "tpl",
-   "areas": [
-    "Cognitivo",
-    "Matemática",
-    "Infantil"
-   ],
-   "etiquetas": [
-    "jogo da glória",
-    "jogo do ganso",
-    "tabuleiro",
-    "dado",
-    "contar",
-    "turnos"
-   ],
-   "descricao": "O clássico jogo da glória (jogo do ganso): lança-se o dado e avança-se pelas 63 casas, com gansos que fazem saltar e voltar a lançar, pontes, pousada, poço, labirinto, prisão e morte. Joga-se por turnos contra outra pessoa ou contra a máquina.\n\nFeito com o plugin MQ Board, por isso pode ser editado: mudar as casas, as regras, o dado, as perguntas e o aspeto, e simular partidas para ver quanto duram.\n\nA imagem do tabuleiro foi criada com o Copilot (Microsoft).",
-   "linguas": [
-    "Português"
-   ],
-   "idade": [
-    "Todas"
-   ],
-   "licenca": "CC BY-NC 4.0",
-   "autor": {
-    "login": "mqtechnologies",
-    "name": "MQ Technologies",
-    "avatar": "https://avatars.githubusercontent.com/mqtechnologies?v=4",
-    "url": "https://github.com/mqtechnologies"
-   },
-   "url": "https://github.com/mqtechnologies/mq-plugins/issues/14",
-   "updated": "2026-12-25T14:25:18.948Z",
-   "previews": [
-    "galeria/f/14/v3/prev1.jpg",
-    "galeria/f/14/v3/prev2.jpg"
-   ],
-   "ecras": 3,
-   "plugins": [
-    "MQ Board"
-   ],
-   "camara": false,
-   "thumb": "galeria/f/14/v3/prev1.jpg",
-   "editable": true,
-   "destacada": false,
-   "remixes": 0,
-   "score": 9,
-   "trend": 3.51
-  },
-  {
-   "versions": [
-    {
-     "v": 1,
      "tag": "g7-v1",
      "date": "2026-11-17T19:02:26.288Z",
      "src": [
@@ -850,7 +850,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.43
+   "trend": 1.42
   },
   {
    "versions": [
@@ -925,7 +925,7 @@
    "destacada": false,
    "remixes": 0,
    "score": 9,
-   "trend": 1.43
+   "trend": 1.42
   },
   {
    "versions": [
@@ -993,8 +993,8 @@
    "destacada": false,
    "remixes": 0,
    "score": 8,
-   "trend": 1.27
+   "trend": 1.26
   }
  ],
- "updated": "2026-12-25T14:25:31.163Z"
+ "updated": "2026-12-25T22:59:42.441Z"
 }
