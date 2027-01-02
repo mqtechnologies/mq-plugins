@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "plugins": [
   {
    "id": "com.musiquence.paint",
@@ -16,13 +16,13 @@
   {
    "id": "com.musiquence.explorer3d",
    "name": "MQ 3D Blocks",
-   "version": "2.13.12",
+   "version": "2.15.0",
    "description": "First-person 3D level made in a grid editor: collect objects, answer questions, keys and doors, hints, reach the exit",
    "icon": "🏰",
    "author": "Musiquence",
-   "file": "plugins/Explorer3D-2.13.12.zip",
-   "size": 587228,
-   "sha256": "6bca78c7184128d8370c583a3f0b49adcc57cce2a08411aab061cf336a9ba896"
+   "file": "plugins/Explorer3D-2.15.0.zip",
+   "size": 671491,
+   "sha256": "9d6b64f10e6f7ebd877f8042ec4cc6134b7ed08514325b29edb196e1b0cdce67"
   },
   {
    "id": "com.musiquence.videoquiz",
